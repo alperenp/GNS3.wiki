@@ -17,7 +17,7 @@ This documentation is explained with VM Player 12.
 # Add new Host VM template to GNS3
 GNS3 requires VMWare-VIX. Go to edit > preferences > VMWare. Set vmrun.exe to "Path to vmrun" field. Without this configuration, it may give python exeption dialog.
 
-![](https://gitlab.dai-labor.de/aces/acs-detection/uploads/3ce937f7fe983b9005295663602623be/Capture.PNG)
+![VMWare Pref](https://gitlab.dai-labor.de/aces/acs-detection/uploads/3ce937f7fe983b9005295663602623be/Capture.PNG)
 
 1.  Select browse end devices
 2.  New appliance template
