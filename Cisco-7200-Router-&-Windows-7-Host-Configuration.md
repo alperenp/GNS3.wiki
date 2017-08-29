@@ -17,7 +17,7 @@ This documentation is explained with VM Player 12.
 # Add new Host VM template to GNS3
 GNS3 requires VMWare-VIX. Go to edit > preferences > VMWare. Set vmrun.exe to "Path to vmrun" field. Without this configuration, it may give python exeption dialog.
 
-![VMWare Pref](https://gitlab.dai-labor.de/aces/acs-detection/uploads/3ce937f7fe983b9005295663602623be/Capture.PNG)
+![VMWare Pref](https://github.com/alperenp/GNS3/blob/master/images/preferences.PNG)
 
 1.  Select browse end devices
 2.  New appliance template
@@ -41,7 +41,7 @@ Caution: After adding new router to GNS3, right click on it and select auto-idle
 * Right click on router and select console and type `show ip dhcp binding` 
 
 # Example Router Configuration
-https://gitlab.dai-labor.de/aces/acs-detection/uploads/fec88593ccced4e28ab0dec5cdc70c03/Capture.PNG
+![Sample Nodes](https://github.com/alperenp/GNS3/blob/master/images/samplenodes.PNG)
 ## R4 FastEthernet 2/1 static IP
 Start R4 and right click on it. Select console.
 1.  `enable`
@@ -98,4 +98,4 @@ Open router console.
 # Ping Windows Host
 In order to ping Windows hosts, you should disable the firewall or give appropriate access to packets from firewall.
 
-https://gitlab.dai-labor.de/aces/acs-detection/uploads/735951686b33842a61393604c87dc36c/Capture.PNG
+![Windows Firewall](https://github.com/alperenp/GNS3/blob/master/images/winfirewall.PNG)
