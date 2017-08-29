@@ -6,14 +6,6 @@
 
 This documentation is explained with VM Player 12.
 
-# Current Windows Server Directiories
-* GNS3 project: C:\Users\emunetuser\GNS3\projects\test
-* VM images: C:\GNS3\VMOptions
-* Base Windows VM Image: C:\GNS3\VMs\IE10.Win7.For.Windows.VMware\IE10_-_Win7-disk1
-* Base Kali VM Image: C:\GNS3\VMs\ubuntu-14.04.5-desktop-i386
-* Programs used in VMs under: C:\GNS3\Tools\GNS3Packet
-* Cisco router image: C:\GNS3\Tools\GNS3Packet\Cisco IOS Images\c7200-advipservicesk9-mz.152-4.S5
-
 # Copy Existing Host Machine to VMPlayer 12
 1.  Go to directory under {VM images}
 2.  Copy and paste the VM image in the same directory
@@ -25,7 +17,7 @@ This documentation is explained with VM Player 12.
 # Add new Host VM template to GNS3
 GNS3 requires VMWare-VIX. Go to edit > preferences > VMWare. Set vmrun.exe to "Path to vmrun" field. Without this configuration, it may give python exeption dialog.
 
-![Capture](/uploads/3ce937f7fe983b9005295663602623be/Capture.PNG)
+![](https://gitlab.dai-labor.de/aces/acs-detection/uploads/3ce937f7fe983b9005295663602623be/Capture.PNG)
 
 1.  Select browse end devices
 2.  New appliance template
@@ -49,7 +41,7 @@ Caution: After adding new router to GNS3, right click on it and select auto-idle
 * Right click on router and select console and type `show ip dhcp binding` 
 
 # Example Router Configuration
-![Capture](/uploads/fec88593ccced4e28ab0dec5cdc70c03/Capture.PNG)
+https://gitlab.dai-labor.de/aces/acs-detection/uploads/fec88593ccced4e28ab0dec5cdc70c03/Capture.PNG
 ## R4 FastEthernet 2/1 static IP
 Start R4 and right click on it. Select console.
 1.  `enable`
@@ -106,4 +98,4 @@ Open router console.
 # Ping Windows Host
 In order to ping Windows hosts, you should disable the firewall or give appropriate access to packets from firewall.
 
-![Capture](/uploads/735951686b33842a61393604c87dc36c/Capture.PNG)
+https://gitlab.dai-labor.de/aces/acs-detection/uploads/735951686b33842a61393604c87dc36c/Capture.PNG
