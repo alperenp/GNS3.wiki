@@ -2,7 +2,7 @@
 
 # Required Programs
 *  VM PLayer 12 or Oracle Virtual Box
-*  VMware-VIX-1.15
+*  VMware-VIX-1.15 (for info see https://blogs.vmware.com/vix/2008/07/what-is-vix-and.html)
 
 This documentation is explained with VM Player 12.
 
