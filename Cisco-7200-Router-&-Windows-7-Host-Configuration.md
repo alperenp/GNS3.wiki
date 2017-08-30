@@ -95,6 +95,17 @@ Open router console.
 7.  `end`
 8.  `copy running-config startup-config`
 
+## R6 Router RIP
+This configuration will enable to routing between other routers.
+Open router console.
+1.  `enable`
+2.  `config terminal`
+3.  `router rip`
+4.  `network 182.16.9.0`
+5.  `network 182.16.10.0`
+6.  `end`
+7.  `copy running-config startup-config`
+
 # Ping Windows Host
 In order to ping Windows hosts, you should disable the firewall or give appropriate access to packets from firewall.
 
