@@ -3,6 +3,7 @@
 # Required Programs
 *  VM PLayer 12 or Oracle Virtual Box
 *  VMware-VIX-1.15 (for info see https://blogs.vmware.com/vix/2008/07/what-is-vix-and.html)
+*  Windows Image (https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
 
 This documentation is explained with VM Player 12.
 
