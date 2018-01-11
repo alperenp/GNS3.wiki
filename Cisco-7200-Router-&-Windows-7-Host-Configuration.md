@@ -92,6 +92,7 @@ Open router console.
 3.  `ip dhcp pool 6` (6 is given for id of dhcp server. Since 6 routers in network, it has basically given as 6)
 4.  `network 182.16.10.0 255.255.255.0`
 5.  `ip dhcp exlcuded-address 182.16.10.1` (disable giving this IP to incoming hosts since it has given to one side of R6 connection)
+6.  `ip dhcp pool 6` (Because after executing step 5, it exits from dhcp-config command line)
 6.  `default-router 182.16.10.1` (sets default gateway for network. **One host cannot go out or ping out of network without this command**)
 7.  `end`
 8.  `copy running-config startup-config`
